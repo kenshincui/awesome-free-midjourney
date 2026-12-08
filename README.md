@@ -160,7 +160,7 @@
 ## 🗨️ Midjourney 其他替代方案
 
 - 👍 [OpenAI DALL-E2](https://openai.com/dall-e-2) - DALL·E 2 is an AI system that can create realistic images and art from a description in natural language.
-- [Stable diffusion online](https://stablediffusionweb.com/) - Stable Diffusion is a latent text-to-image diffusion model capable of generating photo-realistic images given any text input, cultivates autonomous freedom to produce incredible imagery, empowers billions of people to create stunning art within seconds.
+- [Yeri AI (formerly Stable Diffusion Online)](https://yeri.ai/) - Stable Diffusion is a latent text-to-image diffusion model capable of generating photo-realistic images given any text input, cultivates autonomous freedom to produce incredible imagery, empowers billions of people to create stunning art within seconds.
 - [Bing Chat](https://www.bing.com/new) 多模态，支持文生图
 - [百度 文心一言](https://yiyan.baidu.com/) 多模态
 
